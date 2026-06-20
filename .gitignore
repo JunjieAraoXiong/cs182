@@ -1,0 +1,10 @@
+.DS_Store
+
+# Keep restricted or large generated media local unless explicitly requested.
+recordings/raw/
+recordings/extracted-frames/
+fall-2025/**/frames/
+
+# Local scratch/output
+*.tmp
+*.log
